@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iShop</title>
+    <link rel="stylesheet" href="/assest/styles.css">
+    <script src="/assest/cart.js"></script>
+</head>
+<body style="background-color: #088178;">
+    <header>
+        <div class="gridHeader">
+            <div class="Logo">
+                <img style="width: 40px;height: 40px;" src="/assest/Img/1.png">
+            </div>
+            <div class="logoName">
+                <h1>iShop</h1>
+            </div>
+            <div class="searchBox" style="background-color: white;margin-top: 38px;margin-left: 250px;">
+                <input type="search" placeholder="Search in iShop" style="position: absolute;line-height: 3;width: 500px;">
+            </div>
+            <img src="/assest/Img/3.png" style="width: 55px;height: 46px;margin-top: 38px">
+            <div class="cartLogo">
+                <a href="/index.html" style="color: white;margin-right: 10px;margin-left: 150px;text-decoration: none;">Home</a>
+                <a href="" style="color: white;margin-right: 10px;text-decoration: none;">Shop</a>
+                <a style="margin-right: 10px;">About</a>
+                <a style="margin-right: 10px;">Contact Us</a>
+                <a href="/cart.html"><img src="/assest/Img/2.png" style="width: 25px;height: 20px;margin-right: 20px;">
+                    <span id="cart-count" style="color: white;">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>Remove</td>
+                    <td>Image</td>
+                    <td>Product</td>
+                    <td>Price</td>
+                    <td>Quantity</td>
+                    <td>Subtotal</td>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                
+            </tbody>
+        </table>
+        <h2 id="total" style="text-align: center; color: white;">Total: Rs. 0</h2>
+        <button onclick="placeOrder()" style="display: block; margin: 20px auto; padding: 10px 20px; background-color: #111111; color: white; border: none; border-radius: 4px; cursor: pointer;">Place Order</button>
+    </section>
+
+    <footer style="background-color: #25292e;" class="section-p1">
+        <section class="foot">
+            <div class="col">
+                <img src="/assest/Img/1.png" style="width: 40px;height: 40px;">
+                <h4>Contact</h4>
+                <p><strong>Address: </strong> 63D/2A, Alubomulla , Panadura</p>
+                <p><strong>Phone: </strong>+94710000000 / +94725555222</p>
+                <p><strong>Hours: </strong>08.00 - 20.30 Mon - Sunday</p>
+            </div>
+
+            <div class="col">
+                <h4>About</h4>
+                <a>About Us</a>
+                <a>Delivary information</a>
+                <a>Privacy Policy</a>
+                <a>Terms & Conditions</a>
+                <a>Contact Us</a>
+            </div>
+
+            <div class="col">
+                <h4>My Account</h4>
+                <a>Sign In</a>
+                <a>View Cart</a>
+                <a>My Wishlist</a>
+                <a>Track My Order</a>
+                <a>Help</a>
+            </div>
+
+            <div class="col">
+                <h4>Install App</h4>
+                <p>From App Store or Google Play</p>
+                <div class="row">
+                    <img src="/assest/Img/app.png" style="width: 200px;height: 100px;">
+                </div>
+                <p>Secured Payment Gateways</p>
+                <img src="/assest/Img/pay.jpg" style="width: 200px;height: 100px;">
+            </div>
+        </section>
+        <section>
+            <h4 style="text-align: center;color: azure;margin-bottom: 0;"><a href="https://www.icet.lk/" style="color: rgb(4, 20, 23);">ICET</a> | Copyright © iShop 2025 | ce25260033 | Kaveesha Sithum</h4>
+        </section>
+    </footer>
+</body>
+</html>
